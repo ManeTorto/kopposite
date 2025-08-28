@@ -1,0 +1,280 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+}
+
+
+.home {
+    background-image: url('Branding/img/img home.png');
+    background-size: cover;
+    background-color: rgba(0, 0, 0, 0.5); 
+    background-blend-mode: multiply; 
+}
+
+.hero {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    height: 90vh;
+    padding: 40px;
+    color: white;
+    text-align: left;
+}
+
+.hero h1 {
+    margin: 0;
+    position: static;
+    font-size: 100px;
+    font-weight: 400;
+    line-height: 0.78;
+}
+#deladin {
+    margin-left: 75px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 900;
+    margin-right: 36%;
+    margin-left: 40px;
+    margin-top: 16px;
+    color: white;
+}
+
+.logo:hover {
+    color: black;
+    transition: 0.3s;
+}
+
+.header {
+    display: flex;
+    align-items: flex-start;
+}
+
+.header-options {
+    display: flex;
+    gap: 32px;
+    margin-top: 16px;
+}
+
+.header-options a {
+    text-decoration: none;
+    color: white;
+}
+
+.selected-header {
+    color: #FF855C !important; 
+    font-weight: 700 !important;
+}
+
+.header-options a:hover {
+    color: #FF855C; 
+    transition: 0.3s;
+}
+
+.header-icons {
+    margin-left: 39%;
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+
+.filter-container {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+    margin-top: 60px;
+    margin-left: 40px;
+    margin-bottom: 20px;
+  }
+  
+.filter-btn {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.filter-btn:hover {
+    background-color: #f0f0f0;
+}
+
+.icon-btn .icon {
+    width: 16px;
+    height: 16px;
+}
+.icon {
+    width: 14px;
+    height: 14px;
+    margin-left: 6px;
+}
+  
+
+.product-card {
+    width: 200px;
+    border-radius: 12px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.2s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+}
+
+.product-image {
+    width: 100%;
+    border-radius: 8px;
+    object-fit: contain;
+    background: #ddd;
+}
+
+.product-info {
+    text-align: center;
+    margin-top: 8px;
+}
+
+.product-info h3 {
+    font-size: 14px;
+    margin: 6px 0 4px;
+}
+
+.product-price {
+    font-weight: bold;
+    font-size: 15px;
+    margin-bottom: 2px;
+}
+
+.rating {
+    font-size: 13px;
+    color: #777;
+}
+
+.reviews {
+    font-size: 12px;
+    color: #999;
+}
+
+.buy-container {
+    margin-top: 12px;
+    width: 100%;
+}
+
+.buy-btn {
+    width: 100%;
+    background: #F7F2F1;
+    color: #FF855C;
+    border: 1px solid #FF855C;
+    border-radius: 20px;
+    padding: 8px 12px;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background 0.2s ease;
+}
+
+.buy-btn:hover {
+    background: #FF855C;
+    color: white;
+}
+
+.bag-icon {
+    width: 16px;
+    height: 16px;
+}
+
+.products-container{ 
+    display: grid;
+    grid-template-columns: repeat(9,1fr);
+    width: 97%;
+    margin-left: 30px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 40px;
+  font-size: 14px;
+  color: #555;
+}
+
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.footer-logo {
+  font-weight: 900;
+  font-size: 16px;
+  color: black;
+}
+
+.footer-text {
+  font-size: 13px;
+  color: #666;
+}
+
+.footer-copy {
+  font-size: 12px;
+  color: #999;
+  margin-top: 8px;
+}
+
+.footer-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.footer-icons {
+  display: flex;
+  gap: 14px;
+}
+
+.footer-icons img {
+  width: 18px;
+  height: 18px;
+  opacity: 0.7;
+  transition: opacity 0.2s ease;
+}
+
+.footer-icons img:hover {
+  opacity: 1;
+}
+
+.footer-links {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  font-size: 12px;
+  color: #666;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: #FF855C;
+}
